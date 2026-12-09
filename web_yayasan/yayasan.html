@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yayasan Nimba Ilmu Tambakdahan - Pengajian Al-Qur'an Anak-Anak Subang</title>
+  <meta name="description"
+    content="Yayasan Bahriyatul Kubro Nusantara di Kabupaten Subang, Jawa Barat berfokus pada pengajian Al-Qur'an, pembentukan akhlak, dan bimbingan agama anak-anak.">
+  <meta name="keywords"
+    content="Yayasan Bahriyatul Kubro Nusantara, pengajian anak subang, mengaji anak subang, TPA TPQ subang, belajar alquran anak jawa barat">
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="yayasan.css">
+</head>
+
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION BAR
+       ========================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="brand-logo">
+        <div class="logo-wrapper">
+          <img src="images/logo-yayasan.png" alt="Logo Yayasan Nimba Ilmu Tambakdahan" class="logo-img"
+            onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';">
+          <div class="logo-icon" id="logoFallback" style="display:none;">
+            <i class="fas fa-quran"></i>
+          </div>
+        </div>
+        <div class="brand-text">
+          Yayasan <span>Nimba Ilmu Tambakdahan</span>
+        </div>
+      </a>
+
+      <!-- Menu Navigasi -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#beranda" class="nav-link active">Beranda</a>
+        <a href="#tentang" class="nav-link">Tentang Kami</a>
+        <a href="#program" class="nav-link">Program</a>
+        <a href="#dokumentasi" class="nav-link">Dokumentasi</a>
+        <a href="#dampak" class="nav-link">Jadwal</a>
+        <a href="#donasi" class="nav-link">Kontak & Infak</a>
+      </nav>
+
+      <!-- Tombol Aksi Navigation -->
+      <div class="nav-actions">
+        <a href="#donasi" class="btn btn-primary">
+          <i class="fas fa-heart"></i> Infak & Sedekah
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO SECTION (Centered Layout)
+       ========================================== -->
+  <section class="hero-section" id="beranda">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fas fa-check-circle"></i> Pengajian Al-Qur'an Anak-Anak
+        </div>
+
+        <h1 class="hero-title">
+          Yayasan Nimba Ilmu Tambakdahan
+        </h1>
+
+        <p class="hero-description">
+          Lembaga pendidikan Islam yang berkomitmen membimbing anak-anak di Kabupaten Subang untuk mengenal, mencintai,
+          dan mengamalkan Al-Qur'an dengan baik dan benar.
+        </p>
+
+        <div class="hero-location">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>Kabupaten Subang, Jawa Barat, Indonesia</span>
+        </div>
+
+        <div class="hero-cta">
+          <a href="#program" class="btn btn-primary">
+            <i class="fas fa-book-open"></i> Pelajari Program
+          </a>
+          <a href="#donasi" class="btn btn-outline">
+            <i class="fas fa-hand-holding-heart"></i> Dukung Kami
+          </a>
+        </div>
+      </div>
+
+      <!-- Mini Stats -->
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fas fa-child"></i>
+          </div>
+          <div class="stat-text">
+            <div class="stat-number">50+</div>
+            <div class="stat-label">Santri Anak-Anak</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fas fa-calendar-check"></i>
+          </div>
+          <div class="stat-text">
+            <div class="stat-number">Rutin</div>
+            <div class="stat-label">Setiap Minggu</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fas fa-star"></i>
+          </div>
+          <div class="stat-text">
+            <div class="stat-number">Gratis</div>
+            <div class="stat-label">Untuk Semua</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About section -->
+  <section class="about-section" id="tentang">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Tentang Kami</h2>
+        <p class="section-description">
+          Yayasan Bahriyatul Kubro Nusantara adalah lembaga pendidikan Islam yang berkomitmen memberikan pengajian
+          Al-Qur'an berkualitas bagi anak-anak di Kabupaten Subang. Kami percaya bahwa pendidikan agama yang kuat sejak
+          dini adalah fondasi karakter dan akhlak yang mulia.
+        </p>
+      </div>
+
+      <!-- Program Unggulan -->
+      <div id="program" style="margin-bottom: 0;">
+        <div class="text-center center-block" style="margin-bottom: 2.5rem;">
+          <h3 class="section-title" style="font-size: 1.8rem;">Program Utama Kami</h3>
+        </div>
+
+        <div class="program-cards-grid">
+          <!-- Bidang 1: Pembacaan Al-Qur'an & Iqra -->
+          <div class="program-card">
+            <div class="program-card-icon">
+              <i class="fas fa-quran"></i>
+            </div>
+            <h3>Pengajian & Tajwid</h3>
+            <p>
+              Bimbingan membaca Al-Qur'an dan Iqra secara fasih, benar, dan tartil untuk anak-anak di Kabupaten Subang.
+            </p>
+          </div>
+
+          <!-- Bidang 2: Hafalan Surah Pendek -->
+          <div class="program-card">
+            <div class="program-card-icon">
+              <i class="fas fa-star-and-crescent"></i>
+            </div>
+            <h3>Hafalan Surah Pendek</h3>
+            <p>
+              Program hafalan surah-surah pendek (Juz 'Amma) dan ayat pilihan untuk menanamkan kecintaan pada Al-Qur'an.
+            </p>
+          </div>
+
+          <!-- Bidang 3: Adab & Doa Harian -->
+          <div class="program-card">
+            <div class="program-card-icon">
+              <i class="fas fa-praying-hands"></i>
+            </div>
+            <h3>Adab & Doa Harian</h3>
+            <p>
+              Pengajaran adab Islami, hafalan doa-doa harian, dan pembentukan karakter akhlakul karimah anak sejak dini.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Documentation Section -->
+  <section class="documentation-section" id="dokumentasi">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Dokumentasi Kegiatan</h2>
+        <p class="section-description">
+          Momen-momen berharga dari setiap kegiatan pengajian yang menunjukkan antusiasme dan dedikasi anak-anak dalam
+          belajar Al-Qur'an.
+        </p>
+      </div>
+
+      <!-- Filter Controls -->
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">Semua Dokumentasi</button>
+        <button class="filter-btn" data-filter="mengaji">Pengajian Al-Qur'an</button>
+        <button class="filter-btn" data-filter="hafalan">Hafalan Surah</button>
+        <button class="filter-btn" data-filter="adab">Bimbingan Adab</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="gallery-grid" id="galleryGrid">
+        <article class="doc-card" data-category="mengaji">
+          <div class="doc-img-wrapper">
+            <img src="assets/images/dokumentasi-1.jpg" alt="Dokumentasi 1 - Pengajian Rutin Al-Qur'an Anak-Anak"
+              class="doc-img"
+              onerror="this.onerror=null; this.classList.add('img-fallback'); this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'><rect width=\'100%\' height=\'100%\' fill=\'%230f4c3a\'/><text x=\'50%\' y=\'45%\' fill=\'%23ffffff\' font-family=\'sans-serif\' font-size=\'20\' font-weight=\'bold\' text-anchor=\'middle\'>Simpan Foto 1 di:</text><text x=\'50%\' y=\'58%\' fill=\'%23f59e0b\' font-family=\'monospace\' font-size=\'16\' text-anchor=\'middle\'>assets/images/dokumentasi-1.jpg</text></svg>';">
+            <span class="doc-badge">Pengajian</span>
+            <button class="doc-zoom-btn" title="Perbesar Foto">
+              <i class="fas fa-search-plus"></i>
+            </button>
+          </div>
+          <div class="doc-content">
+            <div class="doc-meta">
+              <span><i class="far fa-calendar-alt"></i> Pengajian Rutin</span>
+            </div>
+            <h3 class="doc-title">Pengajian Rutin Al-Qur'an Anak-Anak</h3>
+            <p class="doc-desc">
+              Suasana anak-anak saat mengikuti pengajian Al-Qur'an bersama para pembimbing.
+            </p>
+            <div class="doc-footer">
+              <span class="doc-location"><i class="fas fa-map-marker-alt"></i> Subang, Jawa Barat</span>
+              <span class="read-more-link">Detail <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="doc-card" data-category="mengaji">
+          <div class="doc-img-wrapper">
+            <img src="assets/images/dokumentasi-2.jpg" alt="Dokumentasi 2 - Pembelajaran Iqra & Tajwid Dasar"
+              class="doc-img"
+              onerror="this.onerror=null; this.classList.add('img-fallback'); this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'><rect width=\'100%\' height=\'100%\' fill=\'%230f4c3a\'/><text x=\'50%\' y=\'45%\' fill=\'%23ffffff\' font-family=\'sans-serif\' font-size=\'20\' font-weight=\'bold\' text-anchor=\'middle\'>Simpan Foto 2 di:</text><text x=\'50%\' y=\'58%\' fill=\'%23f59e0b\' font-family=\'monospace\' font-size=\'16\' text-anchor=\'middle\'>assets/images/dokumentasi-2.jpg</text></svg>';">
+            <span class="doc-badge">Tajwid & Iqra</span>
+            <button class="doc-zoom-btn" title="Perbesar Foto">
+              <i class="fas fa-search-plus"></i>
+            </button>
+          </div>
+          <div class="doc-content">
+            <div class="doc-meta">
+              <span><i class="far fa-calendar-alt"></i> Bimbingan Mengaji</span>
+            </div>
+            <h3 class="doc-title">Pembelajaran Iqra & Tajwid Dasar</h3>
+            <p class="doc-desc">
+              Bimbingan membaca huruf hijaiyah dan pengenalan tajwid dasar untuk anak.
+            </p>
+            <div class="doc-footer">
+              <span class="doc-location"><i class="fas fa-map-marker-alt"></i> Subang, Jawa Barat</span>
+              <span class="read-more-link">Detail <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="doc-card" data-category="hafalan">
+          <div class="doc-img-wrapper">
+            <img src="assets/images/dokumentasi-3.jpg" alt="Dokumentasi 3 - Setoran Hafalan Surah Pendek"
+              class="doc-img"
+              onerror="this.onerror=null; this.classList.add('img-fallback'); this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'><rect width=\'100%\' height=\'100%\' fill=\'%230f4c3a\'/><text x=\'50%\' y=\'45%\' fill=\'%23ffffff\' font-family=\'sans-serif\' font-size=\'20\' font-weight=\'bold\' text-anchor=\'middle\'>Simpan Foto 3 di:</text><text x=\'50%\' y=\'58%\' fill=\'%23f59e0b\' font-family=\'monospace\' font-size=\'16\' text-anchor=\'middle\'>assets/images/dokumentasi-3.jpg</text></svg>';">
+            <span class="doc-badge">Hafalan</span>
+            <button class="doc-zoom-btn" title="Perbesar Foto">
+              <i class="fas fa-search-plus"></i>
+            </button>
+          </div>
+          <div class="doc-content">
+            <div class="doc-meta">
+              <span><i class="far fa-calendar-alt"></i> Hafalan Qur'an</span>
+            </div>
+            <h3 class="doc-title">Setoran Hafalan Surah Pendek</h3>
+            <p class="doc-desc">
+              Momen anak-anak saat menyetorkan hafalan surah-surah pendek (Juz 'Amma).
+            </p>
+            <div class="doc-footer">
+              <span class="doc-location"><i class="fas fa-map-marker-alt"></i> Subang, Jawa Barat</span>
+              <span class="read-more-link">Detail <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="doc-card" data-category="adab">
+          <div class="doc-img-wrapper">
+            <img src="assets/images/dokumentasi-4.jpg" alt="Dokumentasi 4 - Bimbingan Doa & Adab Harian" class="doc-img"
+              onerror="this.onerror=null; this.classList.add('img-fallback'); this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'><rect width=\'100%\' height=\'100%\' fill=\'%230f4c3a\'/><text x=\'50%\' y=\'45%\' fill=\'%23ffffff\' font-family=\'sans-serif\' font-size=\'20\' font-weight=\'bold\' text-anchor=\'middle\'>Simpan Foto 4 di:</text><text x=\'50%\' y=\'58%\' fill=\'%23f59e0b\' font-family=\'monospace\' font-size=\'16\' text-anchor=\'middle\'>assets/images/dokumentasi-4.jpg</text></svg>';">
+            <span class="doc-badge">Bimbingan Adab</span>
+            <button class="doc-zoom-btn" title="Perbesar Foto">
+              <i class="fas fa-search-plus"></i>
+            </button>
+          </div>
+          <div class="doc-content">
+            <div class="doc-meta">
+              <span><i class="far fa-calendar-alt"></i> Adab & Doa</span>
+            </div>
+            <h3 class="doc-title">Bimbingan Doa Harian & Adab</h3>
+            <p class="doc-desc">
+              Pembiasaan membaca doa harian dan penanaman adab sopan santun bagi anak-anak.
+            </p>
+            <div class="doc-footer">
+              <span class="doc-location"><i class="fas fa-map-marker-alt"></i> Subang, Jawa Barat</span>
+              <span class="read-more-link">Detail <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="doc-card" data-category="mengaji">
+          <div class="doc-img-wrapper">
+            <img src="assets/images/dokumentasi-5.jpg" alt="Dokumentasi 5 - Kebersamaan Belajar Mengaji" class="doc-img"
+              onerror="this.onerror=null; this.classList.add('img-fallback'); this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'><rect width=\'100%\' height=\'100%\' fill=\'%230f4c3a\'/><text x=\'50%\' y=\'45%\' fill=\'%23ffffff\' font-family=\'sans-serif\' font-size=\'20\' font-weight=\'bold\' text-anchor=\'middle\'>Simpan Foto 5 di:</text><text x=\'50%\' y=\'58%\' fill=\'%23f59e0b\' font-family=\'monospace\' font-size=\'16\' text-anchor=\'middle\'>assets/images/dokumentasi-5.jpg</text></svg>';">
+            <span class="doc-badge">Pengajian</span>
+            <button class="doc-zoom-btn" title="Perbesar Foto">
+              <i class="fas fa-search-plus"></i>
+            </button>
+          </div>
+          <div class="doc-content">
+            <div class="doc-meta">
+              <span><i class="far fa-calendar-alt"></i> Kebersamaan</span>
+            </div>
+            <h3 class="doc-title">Kebersamaan Belajar Mengaji</h3>
+            <p class="doc-desc">
+              Momen penuh kegembiraan anak-anak dalam lingkungan pengajian yang ramah.
+            </p>
+            <div class="doc-footer">
+              <span class="doc-location"><i class="fas fa-map-marker-alt"></i> Subang, Jawa Barat</span>
+              <span class="read-more-link">Detail <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="doc-card" data-category="adab">
+          <div class="doc-img-wrapper">
+            <img src="assets/images/dokumentasi-6.jpg" alt="Dokumentasi 6 - Pembinaan Karakter & Qasidah"
+              class="doc-img"
+              onerror="this.onerror=null; this.classList.add('img-fallback'); this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\' viewBox=\'0 0 600 400\'><rect width=\'100%\' height=\'100%\' fill=\'%230f4c3a\'/><text x=\'50%\' y=\'45%\' fill=\'%23ffffff\' font-family=\'sans-serif\' font-size=\'20\' font-weight=\'bold\' text-anchor=\'middle\'>Simpan Foto 6 di:</text><text x=\'50%\' y=\'58%\' fill=\'%23f59e0b\' font-family=\'monospace\' font-size=\'16\' text-anchor=\'middle\'>assets/images/dokumentasi-6.jpg</text></svg>';">
+            <span class="doc-badge">Pembinaan</span>
+            <button class="doc-zoom-btn" title="Perbesar Foto">
+              <i class="fas fa-search-plus"></i>
+            </button>
+          </div>
+          <div class="doc-content">
+            <div class="doc-meta">
+              <span><i class="far fa-calendar-alt"></i> Pembinaan Character</span>
+            </div>
+            <h3 class="doc-title">Pembinaan Karakter & Seni Islami</h3>
+            <p class="doc-desc">
+              Kegiatan perlombaan hafalan dan pentas seni keagamaan anak-anak.
+            </p>
+            <div class="doc-footer">
+              <span class="doc-location"><i class="fas fa-map-marker-alt"></i> Subang, Jawa Barat</span>
+              <span class="read-more-link">Detail <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Schedule Section -->
+  <section class="schedule-section" id="dampak">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Jadwal Pengajian</h2>
+        <p class="section-description">
+          Program pengajian Al-Qur'an kami diselenggarakan secara rutin setiap minggu dengan metode pembelajaran yang
+          terstruktur dan menyenangkan bagi anak-anak.
+        </p>
+      </div>
+
+      <div class="schedule-grid">
+        <!-- Monday -->
+        <div class="schedule-card">
+          <div class="schedule-header">
+            <div class="schedule-day">Senin</div>
+            <div class="schedule-date">16.00 - 17.30</div>
+          </div>
+          <div class="schedule-content">
+            <div class="schedule-item">
+              <span class="schedule-icon">
+                <i class="fas fa-quran"></i>
+              </span>
+              <div class="schedule-info">
+                <h4>Pengajian Al-Qur'an</h4>
+                <p>Bimbingan membaca dan Tajwid untuk semua level</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wednesday -->
+        <div class="schedule-card">
+          <div class="schedule-header">
+            <div class="schedule-day">Rabu</div>
+            <div class="schedule-date">16.00 - 17.30</div>
+          </div>
+          <div class="schedule-content">
+            <div class="schedule-item">
+              <span class="schedule-icon">
+                <i class="fas fa-bookmark"></i>
+              </span>
+              <div class="schedule-info">
+                <h4>Hafalan & Tadarus</h4>
+                <p>Hafalan surah pendek dan Juz 'Amma</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Friday -->
+        <div class="schedule-card">
+          <div class="schedule-header">
+            <div class="schedule-day">Jumat</div>
+            <div class="schedule-date">15.00 - 17.00</div>
+          </div>
+          <div class="schedule-content">
+            <div class="schedule-item">
+              <span class="schedule-icon">
+                <i class="fas fa-hands-praying"></i>
+              </span>
+              <div class="schedule-info">
+                <h4>Adab & Doa Harian</h4>
+                <p>Penanaman akhlak mulia dan doa-doa sehari-hari</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Saturday -->
+        <div class="schedule-card">
+          <div class="schedule-header">
+            <div class="schedule-day">Sabtu</div>
+            <div class="schedule-date">08.00 - 10.00</div>
+          </div>
+          <div class="schedule-content">
+            <div class="schedule-item">
+              <span class="schedule-icon">
+                <i class="fas fa-star"></i>
+              </span>
+              <div class="schedule-info">
+                <h4>Evaluasi & Review</h4>
+                <p>Penilaian progres dan pengayaan ilmu</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Info Box -->
+      <div class="schedule-info-box">
+        <div class="info-row">
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h5>Tempat Pengajian</h5>
+              <p>Kabupaten Subang, Jawa Barat</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-users"></i>
+            <div>
+              <h5>Target Peserta</h5>
+              <p>Anak-anak usia 5-12 tahun</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-heart"></i>
+            <div>
+              <h5>Biaya Pendaftaran</h5>
+              <p>Gratis - Sukarela</p>
+            </div>
+          </div>
+        </div>
+        <div class="info-cta">
+          <p>Tertarik bergabung? Hubungi kami untuk informasi lebih lanjut.</p>
+          <a href="#donasi" class="btn btn-white" style="color: #0f4c3a; background: #fff;">
+            <i class="fas fa-phone"></i> Hubungi Kami
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Donation section -->
+  <section class="cta-section" id="donasi">
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-grid">
+
+          <!-- Left Info -->
+          <div class="cta-content">
+            <h2>Mari Dukung Pengajian Anak-Anak Yayasan Bahriyatul Kubro Nusantara</h2>
+            <p>
+              Salurkan infak dan sedekah Anda untuk pembiayaan sarana belajar mengaji, kitāb Al-Qur'an, dan kegiatan
+              pengajian anak-anak di Kabupaten Subang, Jawa Barat.
+            </p>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+              <a href="https://wa.me/6281234567890?text=Halo%20Yayasan%20Bahriyatul%20Kubro%20Nusantara,%20saya%20ingin%20bertanya%20mengenai%20pengajian%20anak%20/infak"
+                target="_blank" class="btn btn-accent">
+                <i class="fab fa-whatsapp"></i> Hubungi Pengurus (WhatsApp)
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Copyable Bank Accounts -->
+          <div class="bank-info-cards">
+            <!-- BCA -->
+            <div class="bank-card">
+              <div class="bank-details">
+                <h5>Bank BCA</h5>
+                <div class="bank-number">8830-1928-44</div>
+                <div class="bank-owner">a.n. Yayasan Bahriyatul Kubro Nusantara</div>
+              </div>
+              <button class="copy-btn" data-copy="8830192844">
+                <i class="far fa-copy"></i> Salin
+              </button>
+            </div>
+
+            <!-- Mandiri -->
+            <div class="bank-card">
+              <div class="bank-details">
+                <h5>Bank Mandiri</h5>
+                <div class="bank-number">137-00-198234-9</div>
+                <div class="bank-owner">a.n. Yayasan Bahriyatul Kubro Nusantara</div>
+              </div>
+              <button class="copy-btn" data-copy="137001982349">
+                <i class="far fa-copy"></i> Salin
+              </button>
+            </div>
+
+            <!-- BSI -->
+            <div class="bank-card">
+              <div class="bank-details">
+                <h5>Bank Syariah Indonesia (BSI)</h5>
+                <div class="bank-number">719-203-4411</div>
+                <div class="bank-owner">a.n. Yayasan Bahriyatul Kubro Nusantara</div>
+              </div>
+              <button class="copy-btn" data-copy="7192034411">
+                <i class="far fa-copy"></i> Salin
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       LIGHTBOX MODAL FOR GALLERY DETAIL
+       ========================================== -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-hidden="true">
+    <div class="lightbox-container">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Tutup Detail Modal">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <div class="lightbox-image-box">
+        <img src="" alt="Detail Dokumentasi" id="lightboxImg">
+      </div>
+
+      <div class="lightbox-details">
+        <span class="lightbox-tag" id="lightboxTag">Kategori</span>
+        <h3 class="lightbox-title" id="lightboxTitle">Judul Kegiatan</h3>
+        <p class="lightbox-description" id="lightboxDesc">Deskripsi lengkap dari kegiatan dokumentasi pengajian.</p>
+
+        <div class="lightbox-meta-grid">
+          <div class="meta-box">
+            <h6>Waktu Kegiatan</h6>
+            <p id="lightboxDate">-</p>
+          </div>
+          <div class="meta-box">
+            <h6>Lokasi Pelaksanaan</h6>
+            <p id="lightboxLoc">-</p>
+          </div>
+          <div class="meta-box">
+            <h6>Status Verifikasi</h6>
+            <p><i class="fas fa-check-circle" style="color: #10b981;"></i> Dokumen Resmi</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Col 1: Brand Info -->
+        <div class="footer-brand">
+          <a href="#" class="brand-logo">
+            <div class="logo-icon">
+              <i class="fas fa-quran"></i>
+            </div>
+            <div class="brand-text" style="color: #fff;">
+              Yayasan <span>Nimba Ilmu Tambakdahan</span>
+            </div>
+          </a>
+          <p>
+            Yayasan Nimba Ilmu Tambakdahan berkedudukan di Kabupaten Subang, Jawa Barat, mendedikasikan diri pada
+            kegiatan pengajian Al-Qur'an dan pembentukan karakter anak-anak.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="footer-column">
+          <h5>Tautan Cepat</h5>
+          <div class="footer-links">
+            <a href="#beranda">Beranda</a>
+            <a href="#tentang">Profil Yayasan</a>
+            <a href="#program">Pengajian Anak</a>
+            <a href="#dokumentasi">Galeri Pengajian</a>
+            <a href="#donasi">Infak & Sedekah</a>
+          </div>
+        </div>
+
+        <!-- Col 3: Program -->
+        <div class="footer-column">
+          <h5>Fokus Kegiatan</h5>
+          <div class="footer-links">
+            <a href="#program">Pengajian & Tajwid</a>
+            <a href="#program">Hafalan Surah Pendek</a>
+            <a href="#program">Bimbingan Adab & Doa</a>
+          </div>
+        </div>
+
+        <!-- Col 4: Contact -->
+        <div class="footer-column">
+          <h5>Sekretariat Yayasan</h5>
+          <ul class="contact-info">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Kabupaten Subang, Jawa Barat, Indonesia</span>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <span>kontak@bahriyatulkubro.or.id</span>
+            </li>
+            <li>
+              <i class="fas fa-phone-alt"></i>
+              <span>+62 812-3456-7890</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Yayasan Bahriyatul Kubro Nusantara. Semua Hak Dilindungi.</p>
+        <p>Didedikasikan untuk Pendidikan Al-Qur'an Anak-Anak Indonesia</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript -->
+  <script src="js/yayasan.js"></script>
+</body>
+
+</html>
